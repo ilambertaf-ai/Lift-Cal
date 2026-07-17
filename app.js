@@ -1304,7 +1304,7 @@
     Notification.requestPermission().then(function (permission) {
       updateNotificationStatus();
       if (permission === "granted") {
-        new Notification("Fitness Calendar", { body: "Notifications are enabled while supported by your browser.", icon: "assets/icon-192.png" });
+        new Notification("Fitness Calendar", { body: "Notifications are enabled while supported by your browser.", icon: "icon-192.png" });
         showToast("Notifications enabled.");
       } else showToast("Notifications were not enabled.");
     });

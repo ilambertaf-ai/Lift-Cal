@@ -6,11 +6,11 @@ const APP_SHELL = [
   "./index.html",
   "./styles.css",
   "./app.js",
-  "./data/exercises.js",
+  "./exercises.js",
   "./manifest.webmanifest",
-  "./assets/icon-192.png",
-  "./assets/icon-512.png",
-  "./assets/favicon-32.png"
+  "./icon-192.png",
+  "./icon-512.png",
+  "./favicon-32.png"
 ];
 
 self.addEventListener("install", function (event) {

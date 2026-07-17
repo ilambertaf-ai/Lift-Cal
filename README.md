@@ -25,16 +25,14 @@ Fitness-Calendar/
 ├── manifest.webmanifest
 ├── sw.js
 ├── README.md
-├── data/
-│   └── exercises.js
-└── assets/
-    ├── app-icon.svg
-    ├── favicon-32.png
-    ├── icon-192.png
-    └── icon-512.png
+├── exercises.js
+├── app-icon.svg
+├── favicon-32.png
+├── icon-192.png
+└── icon-512.png
 ```
 
-Keep these names and folders exactly as shown. GitHub filenames are case-sensitive.
+Keep these filenames exactly as shown. This edition is intentionally flat so every file can be uploaded directly to the repository’s top level. GitHub filenames are case-sensitive.
 
 ## Features included
 
@@ -75,7 +73,7 @@ If using the GitHub website:
 4. Enter a short message such as `Add Fitness Calendar app`.
 5. Select **Commit changes**.
 
-To create a nested folder on GitHub manually, use **Add file → Create new file** and enter a path such as `data/exercises.js`. GitHub creates the folder automatically.
+Upload the files themselves, not the enclosing downloaded folder. All files in this edition belong at the repository’s top level.
 
 ### 3. Enable Pages
 
