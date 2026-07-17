@@ -12,7 +12,7 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icon-192.png">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=2">
   <title>Fitness Calendar</title>
 </head>
 <body>
@@ -204,7 +204,7 @@
 
   <dialog id="workout-dialog" class="dialog full-mobile" aria-labelledby="workout-dialog-title">
     <form method="dialog" id="workout-form" class="dialog-content form-dialog">
-      <header class="dialog-header"><button class="icon-button" value="cancel" formnovalidate aria-label="Close">×</button><div><p class="eyebrow">Plan training</p><h2 id="workout-dialog-title">Add workout</h2></div><button class="text-button" id="save-workout-button" value="default" type="submit">Save</button></header>
+      <header class="dialog-header sticky"><button class="icon-button" type="button" data-close-dialog="workout-dialog" aria-label="Close workout form">×</button><div><p class="eyebrow">Plan training</p><h2 id="workout-dialog-title">Add workout</h2></div><button class="text-button" id="save-workout-button" value="default" type="submit">Save</button></header>
       <input id="workout-id" type="hidden">
       <div class="form-grid">
         <label class="span-2">Workout name<input id="workout-name" type="text" maxlength="70" placeholder="e.g., Heavy bench day" required></label>
@@ -223,7 +223,7 @@
 
   <dialog id="exercise-dialog" class="dialog full-mobile" aria-labelledby="exercise-dialog-title">
     <div class="dialog-content library-dialog">
-      <header class="dialog-header"><button class="icon-button" data-close-dialog="exercise-dialog" aria-label="Close">×</button><div><p class="eyebrow">Find a movement</p><h2 id="exercise-dialog-title">Exercise library</h2></div><button class="text-button" id="new-custom-exercise" type="button">+ Custom</button></header>
+      <header class="dialog-header sticky"><button class="icon-button" type="button" data-close-dialog="exercise-dialog" aria-label="Close exercise library">×</button><div><p class="eyebrow">Find a movement</p><h2 id="exercise-dialog-title">Exercise library</h2></div><button class="text-button" id="new-custom-exercise" type="button">+ Custom</button></header>
       <label class="search-field"><span aria-hidden="true">⌕</span><input id="exercise-search" type="search" placeholder="Search exercises, muscles, equipment"></label>
       <div class="filter-row" id="exercise-filters" aria-label="Exercise category filters"></div>
       <div id="exercise-results" class="exercise-results"></div>
@@ -242,7 +242,7 @@
 
   <dialog id="entry-dialog" class="dialog full-mobile" aria-labelledby="entry-dialog-title">
     <form method="dialog" id="entry-form" class="dialog-content form-dialog">
-      <header class="dialog-header"><button class="icon-button" value="cancel" formnovalidate aria-label="Close">×</button><div><p class="eyebrow" id="entry-eyebrow">Daily check-in</p><h2 id="entry-dialog-title">Add entry</h2></div><button class="text-button" value="default" type="submit">Save</button></header>
+      <header class="dialog-header sticky"><button class="icon-button" type="button" data-close-dialog="entry-dialog" aria-label="Close entry form">×</button><div><p class="eyebrow" id="entry-eyebrow">Daily check-in</p><h2 id="entry-dialog-title">Add entry</h2></div><button class="text-button" value="default" type="submit">Save</button></header>
       <input id="entry-type" type="hidden">
       <div id="entry-fields" class="form-grid"></div>
       <button class="primary-button" value="default" type="submit">Save entry</button>
@@ -268,7 +268,7 @@
 
   <dialog id="privacy-dialog" class="dialog full-mobile" aria-labelledby="privacy-title">
     <div class="dialog-content article-dialog">
-      <header class="dialog-header"><button class="icon-button" data-close-dialog="privacy-dialog" aria-label="Close">×</button><div><p class="eyebrow">Local-first by design</p><h2 id="privacy-title">Storage & privacy</h2></div></header>
+      <header class="dialog-header sticky"><button class="icon-button" type="button" data-close-dialog="privacy-dialog" aria-label="Close privacy details">×</button><div><p class="eyebrow">Local-first by design</p><h2 id="privacy-title">Storage & privacy</h2></div></header>
       <div class="privacy-callout"><strong>No cloud account.</strong><span>Fitness Calendar stores your information in this browser, not on GitHub or an external server.</span></div>
       <ul class="detail-list">
         <li>Clearing website data can permanently erase your profiles.</li>
@@ -284,6 +284,6 @@
 
   <input type="date" id="hidden-date-picker" class="visually-hidden-date" tabindex="-1" aria-hidden="true">
   <script src="exercises.js"></script>
-  <script src="app.js"></script>
+  <script src="app.js?v=2"></script>
 </body>
 </html>

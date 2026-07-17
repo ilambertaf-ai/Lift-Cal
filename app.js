@@ -169,7 +169,7 @@
     window.addEventListener("online", updateConnectivity);
     window.addEventListener("offline", updateConnectivity);
     if ("serviceWorker" in navigator) {
-      window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });
+      window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js?v=2").catch(function () {}); });
     }
     if (!activeProfile()) {
       setTimeout(function () { $("#onboarding-dialog").showModal(); }, 60);
